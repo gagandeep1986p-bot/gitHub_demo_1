@@ -1,0 +1,58 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+#header{
+    background-color: #1bcc59;
+    padding: 20px;
+}
+
+/* Navigation */
+.box{
+    text-align: center;
+}
+
+/* Heading */
+.box h1{
+    color: white;
+    font-size: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Product List */
+ul{
+    width: 300px;
+    margin: 40px auto;
+    list-style: none;
+}
+
+/* List Items */
+ul li{
+    background-color: rgb(126, 80, 182);
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+ul li:hover{
+    background-color: #c84b16;
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+}
